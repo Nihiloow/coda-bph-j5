@@ -1,0 +1,27 @@
+class Personnage // Définition de la class Personnage
+{
+    public function __construct(private string $nom, private int $vie)
+    {
+        // Définition des attributs de la class Personnage
+    }
+
+    public function getNom() : string
+    {
+        return $this->nom; // Retourne l'attribut nom défini dans __construct
+    }
+
+    public function setNom(string $nom) : void
+    {
+        $this->nom = $nom; // Modifie la valeur de $this->nom défini initialement
+    }
+
+    public function getVie() : int
+    {
+        return $this->vie; // Retourne l'attribut vie défini dans __construct
+    }
+
+    public function setVie(int $vie) : void
+    {
+        $this->vie = $vie; // Modifie la valeur de $this->vie défini initialement
+    }
+}
